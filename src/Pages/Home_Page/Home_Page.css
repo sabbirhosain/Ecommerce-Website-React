@@ -1,0 +1,55 @@
+.hero_fetchers_section {
+    margin: 20px 0 30px 0;
+}
+
+.hero_fetchers_icon {
+    color: green;
+    margin-top: -6px;
+    font-size: 20px;
+}
+
+.hero_fetchers_headline {
+    color: black;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-family: var(--primary_fonts);
+}
+
+/* --- Categories Section --- */
+.categories_section {
+    margin-bottom: 60px;
+}
+
+.categories_sec_headline,
+.product_sec_headline {
+    font-size: 20px;
+    font-family: var(--primary_fonts);
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.categories_sec_link,
+.product_sec_link {
+    color: black;
+    display: inline-block;
+    background-color: #f8f9fa;
+    font-family: var(--primary_fonts);
+    border: 1px solid gray;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 8px;
+    padding: 5px 8px;
+}
+
+.categories_row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* --- Product Section --- */
+.product_section {
+    margin-bottom: 60px;
+}

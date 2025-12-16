@@ -1,0 +1,20 @@
+.categories_card_colmun {
+    flex-basis: 12%;
+}
+
+.categories_card_box {
+    padding: 20px;
+    background-color: #e8e8e8;
+}
+
+.categories_card_img_box {
+    margin-bottom: 10px;
+}
+
+.categories_card_link {
+    color: black;
+    font-size: 16px;
+    display: block;
+    text-align: center;
+    font-family: var(--primary_fonts);
+}
